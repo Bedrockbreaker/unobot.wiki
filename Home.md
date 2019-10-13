@@ -3,6 +3,8 @@ _A modular card game bot made for discord._
 ## Supported games:
 * Uno
 ## General Commands
+- `!help`
+  - Provides you a link to this page
 - `!play gameName` or `!p gameName`
   - If _gameName_ is a supported game, will start that game in the server, and designate you as the leader.
 - `!join` or `!j`
