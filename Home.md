@@ -1,1 +1,19 @@
-Welcome to the unobot wiki!
+# UNO BOT
+_A modular card game bot made for discord._
+## Supported games:
+* Uno
+## General Commands
+- `!play gameName` or `!p gameName`
+  - If _gameName_ is a supported game, will start that game in the server, and designate you as the leader.
+- `!join` or `!j`
+  - Attempts to join a game currently receiving players.
+- `!start` or `!s`
+  - Leader-only command. After players are finished joining, starts the game. Some games require additional setup -- type this again after the setup is done.
+- `!quit` or `!q`
+  - Quit from the game you are playing.
+- `!kick @user` or `!k @user`
+  - Leader-only command. Attempts to kick the mentioned user from the game.
+- `!endgame`
+  - Leader-only command. Abruptly ends the game.
+- `!timelimit num` or `!tl num`
+  - Sets the time limit of the game to _num_ seconds. If _num_ is 0, no time limit exists. Range 0~9007199254740991
