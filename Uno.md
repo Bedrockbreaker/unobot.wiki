@@ -2,8 +2,8 @@ See the [official rules](https://www.unorules.com/) to learn how to play.
 
 # Commands
 ## Basics
-- `!cardID <option>`
-  - Attempts to discard from your hand the matching card from _cardID_. If a wild, specify one of the following as the option: `<y, yellow, b, blue, r, red, g, green>`
+- `!cardID <color>`
+  - Attempts to discard from your hand the matching card from _cardID_. If a wild, specify one of the following as the color: `<y, yellow, b, blue, r, red, g, green>`
 - `!draw`
   -  Will draw the required number of cards.
 - `!uno`
