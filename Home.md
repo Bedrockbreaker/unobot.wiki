@@ -1,7 +1,7 @@
 # UNO BOT
 _A modular card game bot made for discord._
 ## Supported games:
-* Uno
+* [Uno](https://github.com/Bedrockbreaker/unobot/wiki/Uno)
 ## General Commands
 - `!help`
   - Provides you a link to this page
