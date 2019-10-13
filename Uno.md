@@ -13,10 +13,12 @@ See the [official rules](https://www.unorules.com/) to learn how to play.
 ## Other Commands
 - `!cardID @user`
   - If the card matching _cardID_ is a 7, will swap hands with the mentioned user.
-- `!rule startingCards num`
-  - Changes the starting number of cards dealt at the beginning of a round to _num_. Range 0~9007199254740991
-- 
-# Extra, Optional Rules
+- `!startingCards num`
+  - Changes the starting number of cards dealt at the beginning of a round to _num_. Only usable when deciding the rules for the game. Range 0~9007199254740991
+- `!start`
+  - Instead advances to rule selection. Only the leader has any sway in changing the rules, however, other players can still vote through reacting with emojis. To enable a rule, the leader must react with the appropriate emoji corresponding with that rule.
+# Optional House Rules
+(note that playing with points is just an optional rule, not a house rule.)
 - Draw Until You Discard
   - If you can't discard a card, you keep drawing cards until you can.
 - Stacking
