@@ -11,9 +11,9 @@ _A modular card game bot made for discord._
   - Attempts to join a game currently receiving players.
 - `!start` or `!s`
   - Leader-only command. After players are finished joining, starts the game. Some games require additional setup -- type this again after the setup is done.
-- `!quit` or `!q`
+- `!quit`
   - Quit from the game you are playing.
-- `!kick @user` or `!k @user`
+- `!kick @user`
   - Leader-only command. Attempts to kick the mentioned user from the game.
 - `!endgame`
   - Leader-only command. Abruptly ends the game.
