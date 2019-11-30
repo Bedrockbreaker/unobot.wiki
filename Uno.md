@@ -4,18 +4,18 @@ See the [official rules](https://www.unorules.com/) to learn how to play.
 ## Basics
 - `!cardID <color>`
   - Attempts to discard from your hand the matching card from _cardID_. If a wild, specify one of the following as the color: `<y, yellow, b, blue, r, red, g, green>`
-- `!draw`
+- `!draw` or `!d`
   -  Will draw the required number of cards.
-- `!uno`
+- `!uno` or `!u`
   - If you are down to a single card, calls uno for you. If someone hasn't said uno in time, calls uno on them.
-- `!challenge`
+- `!challenge` or `!c`
   - Challenge a wild draw 4.
 ## Other Commands
 - `!cardID @user`
   - If the card matching _cardID_ is a 7, will swap hands with the mentioned user.
-- `!startingCards num`
+- `!startingCards 𝘯𝘶𝘮` or `!sC 𝘯𝘶𝘮`
   - Changes the starting number of cards dealt at the beginning of a round to _num_. Only usable when deciding the rules for the game. Range 0~9007199254740991
-- `!start`
+- `!start` or `!s`
   - Instead advances to rule selection. Only the leader has any sway in changing the rules, however, other players can still vote through reacting with emojis. To enable a rule, the leader must react with the appropriate emoji corresponding with that rule.
 # Optional House Rules
 (note that playing with points is just an optional rule, not a house rule. See the [official rules](https://www.unorules.com/) for that)
