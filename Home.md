@@ -18,6 +18,6 @@ _A modular card game bot made for discord._
 - `!endGame`
   - Leader-only command. Abruptly ends the game.
 - `!timelimit 𝘯𝘶𝘮` or `!tl 𝘯𝘶𝘮`
-  - Sets the time limit of the game to _num_ seconds. If _num_ is 0, no time limit exists. Range 0~9007199254740991
+  - Sets the time limit of the game to _num_ seconds. If _num_ is 0, no time limit exists. Range 0~360
 - `!midgameJoin` or `!mgj`
   - Toggles the option to allow people to join in the middle of a game. Defaults to true
