@@ -1,4 +1,4 @@
-# UNO BOT
+# CARD BOT
 _A modular card game bot made for discord._
 ## Supported games:
 * [Uno](https://github.com/Bedrockbreaker/unobot/wiki/Uno)
