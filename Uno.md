@@ -7,13 +7,16 @@ See the [official rules](https://www.unorules.com/) to learn how to play.
   - If a wild, type the color after _cardID_, like so: `!ww r`
   - available colors: `[r, red, g, green, b, blue, y, yellow]`
 - `!draw` or `!d`
-  -  Will draw the required number of cards.
+  - Draws a card. If you can't place any cards after you've drawn, type `!endturn`
+- `!endturn`, `!end`, or `!next`
+  - If you've drawn, will advanced to the next player. Allows you to renege on your turn.
 - `!uno` or `!u`
-  - If you are down to a single card, calls uno for you. If someone hasn't said uno in time, calls uno on them.
+  - If you are down to a single card, you'll call uno for yourself. If someone hasn't said uno in time, you'll call uno on them.
 - `!challenge` or `!c`
   - Challenge a wild draw 4.
 ## Other Commands
 - `!𝘤𝘢𝘳𝘥𝘐𝘋 @𝘱𝘭𝘢𝘺𝘦𝘳`
+  - Only usable with the special 0-7s house rule.
   - If the card matching _cardID_ is a 7, will swap hands with the mentioned player.
 - `!startingcards 𝘯𝘶𝘮` or `!sc 𝘯𝘶𝘮`
   - Changes the starting number of cards dealt at the beginning of a round to _num_. Only usable when deciding the rules for the game. Range 0~108
