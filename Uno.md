@@ -1,4 +1,4 @@
-See the [official rules](https://www.unorules.com/) to learn how to play.
+See the [official rules](https://service.mattel.com/instruction_sheets/42001pr.pdf) to learn how to play.
 
 # Commands
 ## Basics
