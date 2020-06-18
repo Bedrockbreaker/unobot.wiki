@@ -11,7 +11,7 @@ _A modular card game bot made for Discord._
     - `!r2.marked` - Finds the oldest "r2" card in your hand, with the trait "marked" being "true".
     - `!bd.stolenfrom:bob` - Finds the oldest "bd" card in your hand, with the trait "stolenfrom" being "bob".
     - `!gs.score:42` - Finds the oldest "gs" card in your hand, with the trait "score" being "42".
-    - `!y0.maked,stolenfrom:bob,score:42` - Finds the oldest "y0" card in your hand, with all of the above mentioned traits.
+    - `!y0.marked,stolenfrom:bob,score:42` - Finds the oldest "y0" card in your hand, with all of the above mentioned traits.
   - Note: `!r2.marked:false` is the same as `!r2`
 
 ## General Commands
