@@ -2,6 +2,8 @@
 _A modular card game bot made for Discord._
 ## Supported games:
 * [Uno](https://github.com/Bedrockbreaker/unobot/wiki/Uno)
+* [Exploding Kittens](https://github.com/Bedrockbreaker/unobot/wiki/Exploding-Kittens)
+* [Wikipedia Game](https://github.com/Bedrockbreaker/unobot/wiki/Wikipedia-Game)
 ## Discarding cards
 - Simple: `!𝘤𝘢𝘳𝘥𝘐𝘋`
   - Finds the oldest card in your hand, matching _cardID_.
