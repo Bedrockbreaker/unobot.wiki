@@ -10,7 +10,7 @@ _A modular card game bot made for Discord._
 - Advanced: `!𝘤𝘢𝘳𝘥𝘐𝘋.𝘵𝘳𝘢𝘪𝘵𝘴`
   - Finds the oldest card in your hand, matching any provided traits.
   - All listed features can be combined together, in any order
-    - `!*.marked,score<=3/>5,!stolenfrom:bob,r` finds any cards which are marked, have a score <= 3 or > 5, were not stolen from bob, and returns a random one.
+    - `!*.marked,score:<=3/>5,!stolenfrom:bob,r` finds any cards which are marked, have a score <= 3 or > 5, were not stolen from bob, and returns a random one.
   - `!𝘤𝘢𝘳𝘥𝘐𝘋.𝘣𝘰𝘰𝘭𝘦𝘢𝘯[:true|false]`
     - Finds the oldest card in your hand, which matches the provided boolean trait.
     - Ex: `!r2.marked` finds the oldest Red 2, which is marked.
