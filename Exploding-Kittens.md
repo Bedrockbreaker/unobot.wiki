@@ -1,4 +1,5 @@
 See the [official rules](https://explodingkittens.com/how-to-play) to learn how to play.
+Supported Aliases (`!p`): `exploding`, `kittens`, `explodingkittens`, `exploding kittens`, `exkit`, `ek`
 
 # Commands
 ## Basics
