@@ -1,5 +1,7 @@
 Originally created by Tom Scott on Youtube.
 
+Supported Aliases (`!p`): `wiki`, `wikipedia`, `wikigame`, `wiki game`, `wikipediagame`, `wikipedia game`
+
 # How to Play
 1. A single player is designated the "Judge."
 2. All other players research a random Wikipedia article, preferably something whose title, when taken out of context, is relatively funny, or a variety of possible explanations for the title can be created.
