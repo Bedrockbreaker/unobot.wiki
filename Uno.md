@@ -1,5 +1,7 @@
 See the [official rules](https://service.mattel.com/instruction_sheets/42001pr.pdf) to learn how to play.
 
+Supported Aliases (`!p`): `uno`
+
 # Commands
 ## Basics
 - `!draw` or `!d`
