@@ -16,10 +16,10 @@ Supported Aliases (`!p`): `phase`, `phase10`, `phase 10`, `phaseten`, `phase ten
   - Attempts to phase using the cards specified
   - Ex: Completing a set of 3 + run of 4 could look like `!phase r2;g2;g2;b2 b5;y6;ww;g8` (the extra Blue 2 is automatically added as part of the set of 3)
   - Also works for Partial Phasing, if that rule is on
-- `!phase 𝘤𝘢𝘳𝘥𝘐𝘋1[;𝘤𝘢𝘳𝘥𝘐𝘋2][;𝘤𝘢𝘳𝘥𝘐𝘋] [𝘯𝘢𝘮𝘦] [𝘱𝘪𝘭𝘦𝘕𝘶𝘮] [s]`
+- `!phase 𝘤𝘢𝘳𝘥𝘐𝘋1[;𝘤𝘢𝘳𝘥𝘐𝘋2][;𝘤𝘢𝘳𝘥𝘐𝘋3] [𝘯𝘢𝘮𝘦 [𝘱𝘪𝘭𝘦𝘕𝘶𝘮]] [s]`
   - Attempts to add the specified cards to 𝘯𝘢𝘮𝘦's phase. (Leave 𝘯𝘢𝘮𝘦 blank for yourself.) Accepts an @, or any portion of their username or nickname.
   - If 𝘱𝘪𝘭𝘦𝘕𝘶𝘮 is specified, attempts to specifically add the cards to the 𝘕th pile of that player's phase. (Leftmost pile is 1, after that is 2, etc.)
-  - If the Move Wilds rule is off, and "s" is specified, and the list of cards has wilds at the start, it will add the wilds to the beginning of the specified phase instead of defaulting to the end (useful for runs).
+  - If the Move Wilds rule is off, and "s" is specified, and the list of cards has wilds at the start, it will add the wilds to the beginning of the specified run instead of defaulting to the end. (Does nothing if adding cards to a set or color group)
   - Ex: `!phase r2;ww;g7` would attempt to add a Red 2, Wild, and Green 7 to your own phase.
   - Ex: `!phase r2;ww;g7 Phil` would attempt to add a Red 2, Wild, and Green 7 to Phillip's phase.
   - Ex: `!phase ww;r2;g7 Phil 2 s` would attempt to add a Wild (at the beginning), a Red 2, and Green 7 to Phillip's 2nd pile of their phase.
@@ -90,5 +90,5 @@ Supported Aliases (`!p`): `phase`, `phase10`, `phase 10`, `phaseten`, `phase ten
 30. 2 sets of 5
 
 # Notes
-- Wilds within a run which could exist at either the start of end always prioritize the end of the run. Most of the time, this doesn't matter. However, if a wild needed to be placed at the beginning, such as knowing an opponent picked up a card which could've been placed at the end had the wild been there, the full command `!ph ww 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧 𝘱𝘪𝘭𝘦𝘕𝘶𝘮 s` is necessary to place it at the beginning.
+- Wilds within a run which could exist at either the start of end always prioritize the end of the run. Most of the time, this doesn't matter. However, if a wild needed to be placed at the beginning, such as knowing an opponent picked up a card which could've been placed at the end had the wild been there, ending the phase command with an "s" (`!ph ww s`) is necessary to place it at the beginning.
 - With careful use of the `!phases a` / `!phases r` commands, phases can be set up in any way desired, including needing to complete the same phase multiple times.
