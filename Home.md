@@ -37,7 +37,8 @@ _A card game bot made for Discord._
   - Sends a command to the game.
   - *Technically,* this can be used in place of all buttons/select menus, but it's highly ill-advised.
 
-## ~~Discarding cards~~ DEPRECATED - PLEASE IGNORE
+## Card Selection Syntax
+DEPRECATED
 - `<cardId>[.<trait1>[,<trait2>[,...]]]`
   - Finds the oldest card in your hand, matching any provided traits.
   - All listed features can be combined together, in any order
@@ -67,3 +68,20 @@ _A card game bot made for Discord._
     - If multiple cards match the provided ID and traits, it randomizes which one will be chosen, instead of the oldest one.
   - `*` or `any`
     - Matches any card's ID
+
+## Player Selection Syntax
+DEPRECATED
+- `[<partialNick>|<partialUsername>][[#]<discriminator>]` or `<@[!]id>`
+  - Grabs all players who match the specified nickname/username with their optional 4-digit discriminator, or match the provided mention.
+  - Ex: suppose there are 2 players: Bobby#1234, nicknamed "Ralph", with id `123412341234123412` and Boberp#7890, nicknamed "bob", with id `098708970987098709`.
+    - `Bob` will grab both players, since both Bobby and Boberp's Username contain the full string.
+    - `bob` will grab both players, since selection is case-insensitive.
+    - `Boberp` will only grab Boberp, since only their Username contains the full string.
+    - `Bob#1234` will only grab Bobby, since only their Username and Discriminator contain the full string.
+    - `Bob7890` will only grab Boberp, since only their Username and Discriminator contain the full string.
+    - `7` will only grab Boberp, since only their Discriminator contains the full string.
+    - `E` will only grab Boberp, since only their Nickname contains the full (case-insensitive) string.
+    - `p` will grab both players, since Bobby's Nickname and Boberp's Username contain the full string.
+    - `<@098709870987097809>` will only grab Boberp, since only they match the mention.
+    - `<@!123412341234123412>` will only grab Bobby, since only they match the mention.
+    - `foo` will grab no one
