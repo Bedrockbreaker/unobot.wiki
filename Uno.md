@@ -1,34 +1,36 @@
 See the [official rules](https://service.mattel.com/instruction_sheets/42001pr.pdf) to learn how to play.
 
-Supported Aliases (`!p`): `uno`
-
 # Commands
-## Basics
-- `!draw` or `!d`
-  - Draws a card. If you can't place any cards after you've drawn or want to renege, type `!next`
-- `!endturn`, `!next`, or `!n`
-  - If you've drawn, will advanced to the next player. Allows you to renege on your turn.
-- `!uno`
-  - If you are down to a single card, you'll call uno for yourself. If someone hasn't said uno in time, you'll call uno on them.
-- `!challenge` or `!c`
-  - Challenge a wild draw 4.
-## Other Commands
-- `!𝘤𝘢𝘳𝘥𝘐𝘋 𝘤𝘰𝘭𝘰𝘳`
-  - Specifies the color for wild cards
-  - Accepted colors: `red, r, green, g, blue, b, yellow, y`
-- `!𝘤𝘢𝘳𝘥𝘐𝘋 @𝘱𝘭𝘢𝘺𝘦𝘳`
-  - Only usable with the special 0-7s house rule.
-  - If the card matching _cardID_ is a 7, will swap hands with the mentioned player.
-- `!startingcards 𝘯𝘶𝘮` or `!sc 𝘯𝘶𝘮`
-  - Changes the starting number of cards dealt at the beginning of a round to _num_. Only usable when deciding the rules for the game. Range 0~108
+Commands marked with a * are redundant with buttons/select menus.
+- `/g settings startingcards <num>` or `/g settings sc <num>`
+  - Changes the number of cards dealt to each player at the beginning of a round.
+  - This *can* be changed during the middle of a game, but will only affect following rounds, if applicable.
+  - Ex: `/g settings startingcards 5`
+- `/g settings score <num>`
+  - Changes the number of points required to win or lose.
+  - This can also be changed mid-game, but any effects from doing so won't take affect until a round is completed.
+  - Ex: `/g settings score 250`
+- *`/g draw` or `/g d`
+  - Draws a card. If you want to renege, use `/g next` to end your turn.
+- *`/g uno`
+  - Calls uno.
+  - Does only 1 action at a time, in this priority:
+    1. If you have 1 card, you save yourself from drawing 2 cards.
+    2. If someone else has 1 card and hasn't said uno, they draw 2 cards.
+    3. Otherwise, you draw 2 cards for falsely calling uno.
+- *`/g challenge`
+  - Challenges a Draw 4.
+  - Note: since there is no way to edit ephemeral messages after a set amount of time, you aren't briefly shown their hand like normal.
+- *`/g <card> [<color>|<player>]`
+  - Discards a card.
+  - See the main wiki page for card-selection and player-selection syntax.
+  - If the card is a wild and `<color>` is a string which starts with one of `r, g, b, y`, it changes the color appropriately.
+  - Ex: `/g ww b`
+  - If the card is a 7 with the special 7s house rule enabled, you swap hands with the specified player.
+  - Ex: `/g r7 bob`
 
-# Optional House Rules
-(note that playing with points is just an optional rule, not a house rule. See the [official rules](https://service.mattel.com/instruction_sheets/42001pr.pdf) for that)
-- Draw Until You Discard
-  - If you can't discard a card, you keep drawing cards until you can.
-- Stacking
-  - When a player discards a draw 2 or draw 4 card, the next player can stack another draw 2 or draw 4 card on top (increasing the potential number of cards to be drawn), and play moves on to the next player.
-- 0-7 Special Cards
-  - When a 0 card is played, all players swap hands in the direction of play. When a 7 card is played, that player must choose another player to swap hands with.
-- Jump-in
-  - At any point during the game (including other peoples' turns) you may play a card if it exactly matches the current discarded card. Play begins as if that player had just taken their turn.
+# Technical Notes
+- When the draw pile is depleted, an entirely new deck of cards is created and used, instead of reshuffling the discard pile.
+- Due to Discord's policies, ephemeral messages are *not* allowed to be edited or sent to users unless they specifically sent an interaction to the bot (slash command, button, select menu, etc.)
+  - This means if your hand changes due to the action of another player (i.e. they play a 7 with the special 7s house rule), a "ping" notification will appear on the board, indicating you need to manually redisplay your hand.
+- Teams are not currently supported.
