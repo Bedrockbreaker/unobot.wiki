@@ -1,7 +1,5 @@
 Originally created by Tom Scott on Youtube.
 
-Supported Aliases (`!p`): `wiki`, `wikipedia`, `wikigame`, `wiki game`, `wikipediagame`, `wikipedia game`
-
 # How to Play
 1. A single player is designated the "Judge."
 2. All other players research a random Wikipedia article, preferably something whose title, when taken out of context, is relatively funny, or a variety of possible explanations for the title can be created.
@@ -12,12 +10,19 @@ Supported Aliases (`!p`): `wiki`, `wikipedia`, `wikigame`, `wiki game`, `wikiped
 7. The player telling the truth researches another article and submits just the title, so the process can be repeated.
 
 # Commands
-- `!𝘯𝘢𝘮𝘦 𝘰𝘧 𝘢𝘳𝘵𝘪𝘤𝘭𝘦`
-  - Submits the article. If multiple are submitted, each player is given an equal chance of being chosen, then a random article is chosen from that one player.
-- `!`
+Commands marked with a * are redundant of Buttons/Select Menus
+- `/g <article name>`
+  - Submits the article. If multiple are submitted, each player is given an equal chance of being chosen, before a random article is chosen from that player.
+  - Ex: `/g Gigelorum` (https://en.wikipedia.org/wiki/Gigelorum)
+- `/g delete <num>`
+  - Removes your Nth submission (1-indexed)
+  - Ex: `/g delete 2`
+- *`/g get`
   - Pulls a random article from all submissions, except from the one who typed the command.
   - Also designates them as the Judge for this round.
-- `!guess 𝘯𝘢𝘮𝘦`
+- *`/g guess <player>`
   - Used by the Judge when they want to guess who is telling the truth. Automatically calculates points.
-  - 𝘯𝘢𝘮𝘦 can be an @, or any portion of their username or nickname.
-  - Ex: `!guess Phil` in a game with Phillip#1234 would guess Phillip as the person telling the truth.
+  - See the main wiki page for player-selection syntax
+
+# Technical Notes
+- Article titles cannot begin with the words `get, delete, guess`
